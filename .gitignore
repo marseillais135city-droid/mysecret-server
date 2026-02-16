@@ -1,0 +1,4 @@
+node_modules/
+ghost.db
+ghost.db-shm
+ghost.db-wal
